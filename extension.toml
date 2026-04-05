@@ -4,4 +4,4 @@ version = "0.0.1"
 schema_version = 1
 authors = ["Inderjeet Singh <inderjeet.singh@fujitsu.com>"]
 description = "A warm, amber-tinted dark and light theme inspired by Claude Code's terminal aesthetic"
-repository = "https://github.com/indi-singh/claude-warm-theme"
+repository = "https://github.com/intherejeet/claude-warm-theme"
